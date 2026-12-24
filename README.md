@@ -14,6 +14,7 @@ A nightly job that reads the last 24 hours of Gmail, sorts each email with simpl
 
 - Claude Certified Architect Professional
 - Claude Certified Developer
+- Google Generative AI Leader
 - Microsoft Certified: SQL AI Developer Associate (DP-800)
 
 ## Contact
