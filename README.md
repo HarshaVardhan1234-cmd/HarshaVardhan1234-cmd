@@ -12,9 +12,9 @@ A nightly job that reads the last 24 hours of Gmail, sorts each email with simpl
 
 ## Certifications
 
-- Claude Certified Architect Professional
-- Claude Certified Developer
-- Google Generative AI Leader
+- [Claude Certified Architect – Professional](https://www.credly.com/badges/1351ea78-9911-429c-8623-fdf372a0230b/public_url) (Anthropic)
+- [Claude Certified Developer – Professional](https://www.credly.com/badges/31a1afd3-cf27-4bc6-bae6-8319146103d4/public_url) (Anthropic)
+- [Generative AI Leader](https://www.credly.com/badges/1dd8c6ba-2426-409d-9d0b-672c0d52df23/public_url) (Google Cloud)
 - Microsoft Certified: SQL AI Developer Associate (DP-800)
 
 ## Contact
